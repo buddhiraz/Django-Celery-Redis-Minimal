@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.idea/
+.vscode/
+
+# Runtime state, recreated locally
+db.sqlite3
+celerybeat-schedule*
+celerybeat.pid
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+tfplan
